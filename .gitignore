@@ -1,0 +1,5 @@
+TomatoProject/venv/
+TomatoProject/dist/
+*.pyd
+*.dll
+*.lib
